@@ -1,11 +1,11 @@
 # Tiny Tapeout project information
 project:
-  title: "Asynchronous FIFO"           # Project title
-  author: "Bala shanmukh sarath sanjay shashidhar.s eleena mohapatra"                       # Your name
-  discord: "bala699"                   # Your discord username
+  title: "Asynchronous FIFO"
+  author: "Bala shanmukh sarath sanjay shashidhar.s eleena mohapatra"
+  discord: "bala699"
   description: "8-bit 16-depth Async FIFO"
   language: "Verilog"
-  clock_hz: 50000000                   # 50 MHz
+  clock_hz: 50000000
 
   # How many tiles your design occupies? A single tile is about 167x108 uM.
   tiles: "1x1"
@@ -19,37 +19,38 @@ project:
     - "tt_um_async_fifo.v"
     - "tt_async_fifo_tb.v"
 
-  # The pinout of your project. Leave unused pins blank.
-  pinout:
-    # Inputs
-    ui[0]: "data_in[0]"
-    ui[1]: "data_in[1]"
-    ui[2]: "data_in[2]"
-    ui[3]: "data_in[3]"
-    ui[4]: "data_in[4]"
-    ui[5]: "data_in[5]"
-    ui[6]: "data_in[6]"
-    ui[7]: "data_in[7]"
+# The pinout of your project. Leave unused pins blank.
+# Notice how "pinout:" is not indented!
+pinout:
+  # Inputs
+  ui[0]: "data_in[0]"
+  ui[1]: "data_in[1]"
+  ui[2]: "data_in[2]"
+  ui[3]: "data_in[3]"
+  ui[4]: "data_in[4]"
+  ui[5]: "data_in[5]"
+  ui[6]: "data_in[6]"
+  ui[7]: "data_in[7]"
 
-    # Outputs
-    uo[0]: "data_out[0]"
-    uo[1]: "data_out[1]"
-    uo[2]: "data_out[2]"
-    uo[3]: "data_out[3]"
-    uo[4]: "data_out[4]"
-    uo[5]: "data_out[5]"
-    uo[6]: "data_out[6]"
-    uo[7]: "data_out[7]"
+  # Outputs
+  uo[0]: "data_out[0]"
+  uo[1]: "data_out[1]"
+  uo[2]: "data_out[2]"
+  uo[3]: "data_out[3]"
+  uo[4]: "data_out[4]"
+  uo[5]: "data_out[5]"
+  uo[6]: "data_out[6]"
+  uo[7]: "data_out[7]"
 
-    # Bidirectional pins
-    uio[0]: "rd_clk"
-    uio[1]: "wr_en"
-    uio[2]: "rd_en"
-    uio[3]: ""
-    uio[4]: "full"
-    uio[5]: "empty"
-    uio[6]: "almost_full"
-    uio[7]: "almost_empty"
+  # Bidirectional pins
+  uio[0]: "rd_clk"
+  uio[1]: "wr_en"
+  uio[2]: "rd_en"
+  uio[3]: ""
+  uio[4]: "full"
+  uio[5]: "empty"
+  uio[6]: "almost_full"
+  uio[7]: "almost_empty"
 
 # Do not change!
 yaml_version: 6
