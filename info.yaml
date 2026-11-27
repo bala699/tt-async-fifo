@@ -17,7 +17,6 @@ project:
   source_files:
     - "async_fifo.v"
     - "tt_um_async_fifo.v"
-    - "tt_async_fifo_tb.v"
 
 # The pinout of your project. Leave unused pins blank.
 # Notice how "pinout:" is not indented!
